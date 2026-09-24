@@ -1,19 +1,19 @@
 name: bengali-ccmp
-GENERATOR: hb-view
-FONT: TiroBangla-Regular.ttf
+generator: hb-view
+font: images/example-fonts/TiroBangla-Regular.ttf
 basecolor: 000000
 components:
 - before:
     unicodes: 09dd
+    fontsize: 110
     options: --preserve-default-ignorables
     margin: 2,16,2,16
     features: -init
 - right-arrow:
-    file: right-arrow.svg
+    file: images/bengali/right-arrow.svg
 - after:
-    # the 09dd glyph is already two components; the decomposition is
-    # illustratable purely through CSS classes as a result.
-    unicodes: 09dd 
+    unicodes: 09a2,09bc
+    fontsize: 110
     margin: 2,16,2,16
-    features: -init
+    features: -init,-nukt
 cssclasses: [c0, arrow, c1, c2]
