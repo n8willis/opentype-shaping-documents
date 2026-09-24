@@ -121,11 +121,11 @@ class svgComponent():
         import subprocess
 
         # test that self.generator exists
-        print(f'[Component `{self.name}`]: Checking for the presence of image generator: {self.generator}', file=sys.stderr)
+        print(f' - [Component `{self.name}`]: Checking for the presence of image generator: {self.generator}... ', file=sys.stderr, end="")
         if not shutil.which(self.generator):
             raise Exception(f'[Component `{self.name}`]: The image generator {self.generator} cannot be found on the system.')
         else:
-            print(f'[Component `{self.name}`]: image generator {self.generator} exists', file=sys.stderr)
+            print(f'Generator exists.', file=sys.stderr)
             # build the command
             command = [f'{self.generator}',
                        "--output-format=svg",            # generates SVG output, and sends it to stdout
@@ -139,12 +139,12 @@ class svgComponent():
                        ]
 
             # call the command, capturing the results from stdout
-            print(f'[Component `{self.name}`], generate command: {command}', file=sys.stderr)
+            print(f' - [Component `{self.name}`], generate command: {command}', file=sys.stderr)
             result = subprocess.run(command, capture_output=True, encoding="utf8")
-            print(f'[Component `{self.name}`] generated', file=sys.stderr)
+            print(f' - [Component `{self.name}`], generated successfully.', file=sys.stderr)
             #result = subprocess.run(command, stdout=subprocess.PIPE)
             if result.returncode:
-                print(f'[Component `{self.name}`]: image generator error: return code {result.returncode}')
+                print(f' - [Component `{self.name}`]: image generator error: return code {result.returncode}')
                 raise OSError(f'[Component `{self.name}`]: {result.stderr}')
 
         # capture any errors and raise them as exceptions from stderr?
@@ -180,12 +180,12 @@ class svgFileComponent():
         self.name = name
 
         # turn `filepath` into an absolute path
-        print(f'[Component `{self.name}`]: Checking for the presence of external file: {filepath}', file=sys.stderr)
+        print(f' - [Component `{self.name}`]: Checking for the presence of external file: {filepath}... ', file=sys.stderr, end="")
         p = Path(filepath)
         if p.exists():
             p = p.resolve()
             self.file = p
-            print(f'[Component `{self.name}`]: ixternal file: {self.file} exists', file=sys.stderr)
+            print(f'File found.', file=sys.stderr)
         else:
             raise OSError(f'[Component `{self.name}`]: the font file {filepath} could not be located. Does {p} exist?')
         return None
@@ -195,7 +195,7 @@ class svgFileComponent():
         #from lxml import etree as ET # shouldn't be necessary; loads from package....
         namespace = "{http://www.w3.org/2000/svg}"
 
-        print(f'[Component `{self.name}`], loading external file: {self.file}', file=sys.stderr)
+        print(f' - [Component `{self.name}`], loading external file: {self.file}', file=sys.stderr)
         with open(self.file, 'r+t', encoding='utf-8') as svgfile:
             self.tree = ET.parse(svgfile)
             self.root = self.tree.getroot()
@@ -411,6 +411,7 @@ class Illustration():
             print(f'[{self.name}]: Iterating through components...', file=sys.stderr)
             for component in self.components:
                 # Build each component by calling its own .generate()
+                print(f'[{self.name}]: Generating `{component.name}` component...', file=sys.stderr)
                 svgs.append(component.generate())
                     
         if svgs:
@@ -435,11 +436,11 @@ class Illustration():
                         # Use io.BytesIO as a file-like substitute... svg_stack will
                         # try to load the file-like object via lxml, and lxml complains
                         # about io.StringIO objects....
-                        print(f'adding SVG to layout', file=sys.stderr)
+                        print(f'[{self.name}]: Adding SVG to layout... ', file=sys.stderr, end="")
                         layout1.addSVG(io.BytesIO(bytes(svg, 'utf-8')), alignment=ss.AlignCenter)
-                        print(f'added SVG to layout', file=sys.stderr)
+                        print(f'Done.', file=sys.stderr)
 
-                    print(f'adding layout to document', file=sys.stderr)
+                    print(f'[{self.name}]: Adding layout to document.', file=sys.stderr)
                     doc.setLayout(layout1)
  
                     print(f'[{self.name}]: Completing horizontal layout for the illustration.', file=sys.stderr)
@@ -530,6 +531,7 @@ class Illustration():
         print(f'[{self.name}]: Applying CSS classes to the <use> elements in the illustration.', file=sys.stderr)
  
         if not classlist:
+            print(f'[{self.name}]: Using built-in CSS classes from the illustration configuration.', file=sys.stderr)
             classlist = self.cssclasses
              
         if not self.data:
@@ -574,7 +576,7 @@ class Illustration():
                                 # TODO: append to the class, rather than replacing it.
                                 #       Not sure how duplicate classes would be handled by ETree....
                                 elem.attrib["class"] = classlist.pop(0)
-                                print(elem.tag, elem.attrib["class"])
+                                print(f'- [<use> element], assigning CSS class `{elem.attrib["class"]}`.', file=sys.stderr)
                             else:
                                 # We should pass pre-existing class attributes through, not considering them errors
                                 print(f'[{self.name}]: Unexpected: encountered a <use> element with non-empty classes', file=sys.stderr)
@@ -646,18 +648,18 @@ class Illustration():
                 # ... prepending id_prefix to all id declarations
                 if elem != root:
                     if "id" in elem.attrib:
-                        print(f'[{self.name}]: {elem.tag} old id = {elem.attrib["id"]}', file=sys.stderr)
+                        print(f' - [{id_prefix}.svg]: {elem.tag} old id = {elem.attrib["id"]}', file=sys.stderr)
                         old_id = elem.attrib["id"]
                         if old_id[0:1] != "id":
                             elem.set("id", id_prefix + ":" + old_id)
-                            print(f'[{self.name}]: Element {elem.tag}, new id: {elem.attrib["id"]}', file=sys.stderr)
+                            print(f' - [{id_prefix}.svg]: Element {elem.tag}, new id: {elem.attrib["id"]}', file=sys.stderr)
                         else:
-                            print(f'[{self.name}]: Error: {elem.tag} has unexpected id: {elem.attrib["id"]}', file=sys.stderr)
+                            print(f' - [{id_prefix}.svg]: Error: {elem.tag} has unexpected id: {elem.attrib["id"]}', file=sys.stderr)
                             raise ValueError(f'Element id found = {elem.attrib["id"]}')
                      
                     # ... prepending id_prefix to all id hrefs
                     if ( "{" + d["xlink"] + "}" + "href" in elem.attrib):
-                        print(f'[{self.name}]: Xlink element {elem.tag}, assigning id to target', file=sys.stderr)
+                        print(f' - [{id_prefix}.svg]: Xlink element {elem.tag}, applying id prefix to target', file=sys.stderr)
                         old_target = elem.attrib["{" + d["xlink"] + "}" + "href"]
                         # sample::
                         #       before prepend:
@@ -669,9 +671,9 @@ class Illustration():
  
                         if old_target[1:2] != "id":
                             elem.set("{" + d["xlink"] + "}" + "href", "#" + id_prefix + ":" + old_target[1:])
-                            print(f'[{self.name}]: {elem.attrib}', file=sys.stderr)
+                            print(f' - [{id_prefix}.svg]: {elem.attrib}', file=sys.stderr)
                         else:
-                            print(f'[{self.name}]: Unexpected, element {elem.tag} has unexpected target: {old_target}', file=sys.stderr)
+                            print(f' - [{id_prefix}.svg]: Unexpected, element {elem.tag} has unexpected target: {old_target}', file=sys.stderr)
  
         # Return the altered SVG as a string, since it's intended to be written to file
         return ET.tostring(tree, encoding="unicode")
