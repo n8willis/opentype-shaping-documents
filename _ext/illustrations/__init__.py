@@ -340,8 +340,13 @@ class Illustration():
                         for key in component.keys():
                             component_name = key
                             component_structure = component[key]
-                            if "file" in component_structure:
+                            print(f'[{key}] component_structure = {component_structure}, {type(component_structure)}', file=sys.stderr) ### Debugging
+                            if "file" in component_structure.keys():
 
+                                # This is a hack, working around the fact that CURRENTLY, a "file" component
+                                # is generated with a "  -" in front of it, which causes the YAML parser to
+                                # return it wrapped in a list. It's a one-element list, and inside it list[0]
+                                # is also a one-element dict, so that's not great.
                                 print(f'[{self.name}]: Found external-file key = {component_structure.get("file")}...', file=sys.stderr)
                                 filep = self.dirbase / component_structure.get("file")
                     
@@ -365,13 +370,12 @@ class Illustration():
                 return None
             
         else:
-            print(f'[{self.name}]: No configuration file found; initializing emtpy Illustration object', file=sys.stderr)
+            print(f'[{self.name}]: No configuration file found; initializing emtpy Illustration object.', file=sys.stderr)
             self.name = None
             self.generator = "hb-view"
             self.font = None
             self.components = []
             self.basecolor = "000000"
-            #self.source = None # Is this attribute deprecated / dead now?
             self.cssclasses = []
             self.duplicates = []
             self.build_intermediates = False
@@ -385,12 +389,19 @@ class Illustration():
 
         This method iterates through all of the consitutent svgComponents that
         make up the illustration, generating each (or loading it directly from
-        an external file), then concatenates them into a single SVG.
+        an external file), then concatenates them into a single SVG using the
+        appropriate layout structure.
+
+        Two layouts are curretnly supported. Single-component illustrations are
+        constructed with the "solo" layout, which needs no concatenation. Multi-
+        component illustrations are constructed with "horizontal" layout, which
+        places each component next to the previous component, in left-to-right
+        order, as the components are found in the component list.
 
         The resulting SVG representation is held in self.data as plain text (UTF-8).
-        It is not exported to file; you must call .write() for that, after
-        optionally updating the CSS classes of the constituent parts with
-        .apply_css_classes().
+        It is not exported to file by this .build() method itself; you must call
+        .write() for that, after optionally updating the CSS classes of the
+        constituent parts with .apply_css_classes().
 
         The .build() method *does* automatically set the viewBox to the correct
         width and height required to show all elements; this is necessary because
@@ -537,6 +548,8 @@ class Illustration():
         if not self.data:
             raise ValueError(f'[{self.name}]: The illustration does not contain SVGs in its .data attribute;'
                              'it must be built before CSS classes can be assigned.')
+        elif len(classlist) == 0:
+            print(f'[{self.name}]: No built-in CSS classes are listed in the illustration configuration; no CSS classes written.', file=sys.stderr)
         else:
             # Check the length of the classlist
             u_count = self.data.count("<use ")
@@ -589,7 +602,7 @@ class Illustration():
  
      
     def prepend_elementIDs(self, svg_data, id_prefix):
-        """Insert a prefix into the ID of  each SVG element, to ensure uniqueness.
+        """Insert a prefix into the ID of each SVG element, to ensure uniqueness.
  
         This function is meant to guarantee that every SVG and all of that SVGs child
         elements has an ID attribute that is unique within the entire document. The
@@ -679,16 +692,56 @@ class Illustration():
         return ET.tostring(tree, encoding="unicode")
  
  
-    def write(self, filename_stub=None):
+    def write(self, filename_stub=None, output_dir=None):
         """Write the illustration to an SVG file, using the supplied filename stub.
+
+        Optionally, a separate output directory can be provided as an argument, and
+        all intermediate and final files will be saved to that directory. If no output
+        directory is specified, then files will be written to the current working
+        directory.
  
         This will also write out any requested duplicate illustrations into their own
         SVG files, using the filename stubs found in the `duplicates` block in the
         YAML configuration file for the primary illustration."""
+        #
+        # TODO: Generating the right-arrow.svg from its YAML is currently a special case.
+        #       Moving it out of per-script subdirectories and into `images/COMMON` does
+        #       allow it to be built automatically and referenced in each individual case,
+        #       by changing the `file: ` references to it in each illustration YAML file.
+        #
+        #       But, currently, it also lacks CSS classes and it probably does NOT need
+        #       to have prepend_elementIDs() called during write(). The CSS class case is
+        #       currently handled by having apply_css_classes() skip the CSS if there are
+        #       no classes in the YAML *and* there are no classes provided as an argument,
+        #       which matches what's encountered when building right-arrow.svg.
+        #
+        #       I'm not certain that extraneous IDs in the final SVG actually do any harm,
+        #       but they definitely add clutter.
+        #
+        #       So we could special-case right-arrow.yaml in write() somehow, but it seems
+        #       clearer to have a --prepend_element_IDs flag in Illustration.__init__(),
+        #       and also provide a matching flag in the build_svg.py script (which gets
+        #       passed through to __init__() ).
+        #
+        #       Alternatively, we could rewrite prepend_elementIDs() to function more like
+        #       apply_css_classes(), operating on `self` and updating the self.data directly,
+        #       rather than applying to a separate `svg_data` argument. Then we'd have to
+        #       update the build_svg.py script to call it. The reason that prepend_elementIDs()
+        #       works differently is that duplicates need to get different elementIDs from
+        #       the original illustration SVG (and different elementIDs from each other).
+        #       So the rewrite would require a fix for that.
+        #
+        #       Either way, we would still have to special-case the build recipe in the
+        #       Makefile, but that seems better, since the Makefile is a formula for the
+        #       specifics of the build.
+        #       
         print(f'[{self.name}]: Writing SVG content out to files', file=sys.stderr)
  
         if not filename_stub:
             filename_stub = self.name
+
+        if not output_dir:
+            output_dir = Path.cwd()
          
         if not self.data:
             raise ValueError(f'[{self.name}]: Writing to file: the illustration does not contain SVGs in its .data attribute;'
@@ -699,21 +752,21 @@ class Illustration():
         # to file.
         # Here, as elsewhere, we probably don't need to update self.data. Doing so might
         # save a few cycles if we were writing again and again, but that's not the use case.
-        with open(filename_stub + ".svg", 'w+t', encoding="utf-8") as outfile:
-            print(f'[{self.name}]: Writing SVG content out to file {filename_stub}.svg', file=sys.stderr)
+        with open(output_dir / (filename_stub + ".svg"), 'w+t', encoding="utf-8") as outfile:
+            print(f'[{self.name}]: Writing SVG content out to file {outfile}', file=sys.stderr)
             outfile.write( self.prepend_elementIDs(self.data, filename_stub) )
  
         # Handle all requested image duplicates.
         if self.duplicates:
             # Create a copy for each entry in the self.duplicates list
-            for duplicate in self.duplicates:                
-                # Apply distinct element IDs to self.data, using 'duplicate' instead of
-                # filename_stub.
+            for duplicate_stub in self.duplicates:                
+                # Apply distinct element IDs to self.data, using 'duplicate_stub' instead of
+                # filename_stub as the atomic prefix.
                 # Make an ET.tree for each duplicate, apply the ID, write it to
                 # its own file, but don't overwrite that ET.tree back into self.data
-                with open(duplicate + ".svg", 'w+t', encoding="utf-8") as outfile:
-                    print(f'[{self.name}]: Writing SVG content out to duplicate illustration {duplicate}.svg', file=sys.stderr)
-                    outfile.write( self.prepend_elementIDs(self.data, duplicate) )
+                with open(output_dir / (duplicate_stub + ".svg"), 'w+t', encoding="utf-8") as outfile:
+                    print(f'[{self.name}]: Writing SVG content out to duplicate illustration {duplicate_stub}.svg', file=sys.stderr)
+                    outfile.write( self.prepend_elementIDs(self.data, duplicate_stub) )
                      
         return None
      
