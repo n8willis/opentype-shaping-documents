@@ -9,7 +9,6 @@
    the font file must exist, because no processing can proceed if the font file
    cannot be found.
 
-
    The rest of the build system expects the path to the YAML configuration file
    to be beneath `docroot`, because the complete illustrations get incorporated
    inline into the generated output files.
@@ -44,58 +43,60 @@ import _ext.illustrations as ill
 
 def main(docroot, fontdir, yaml_descriptor, custom_name=None, apply_css_classes=True, write_intermediate_files=False, write_final_files=True):
 
-    # test if docroot exists / is a valid path
-    p = Path(docroot)
-    if not p.exists():
-        raise OSError(f'The docroot argument `{docroot}` could not be located.')
-
-    # test if yaml_descriptor is a full path?
-    # if yes, test if yaml_descriptor exists
+    # Test if docroot exists / is a valid path
+    if not Path(docroot).exists():
+        raise OSError(f'The docroot argument "{docroot}" could not be located.')
     
-    # if no, test if `docroot / yaml_descriptor` exists
+    # Test if yaml_descriptor exists
+    if not Path(yaml_descriptor).exists():
+        raise OSError(f'The YAML descriptor argument "{yaml_descriptor}" could not be located.')
 
+    # Instantiate the illustration from its YAML definition
     print(f'Working from document root {docroot}, loading illustration definition {yaml_descriptor} ...', file=sys.stderr)
     illustration = ill.Illustration(docroot, docroot + yaml_descriptor)
 
+    # Handle any custom-name request
     if custom_name:
-        print(f'Setting custom illustration name: {custom_name}', file=sys.stderr)
+        print(f'Setting custom illustration name: {custom_name}...', file=sys.stderr, end="")
         illustration.set_name(custom_name)
-        
-    print(f'Building illustration {illustration.name}', file=sys.stderr)
-    illustration.build()
-    
-    if apply_css_classes:
-        print(f'Applying CSS classes to illustration elements...', file=sys.stderr)
-        illustration.apply_css_classes()
+        print(f' done.', file=sys.stderr)
 
+    # Build the illustration object. Any problems in the YAML definition will be raised as errors
+    # by the Illustration.build() method here.
+    print(f'Building illustration {illustration.name} from definition...', file=sys.stderr, end="")
+    illustration.build()
+    print(f' done.', file=sys.stderr)
+
+    # Assign CSS classes to the SVG glyph elements, unless that was deactivated by CLI argument
+    if apply_css_classes:
+        print(f'Applying CSS classes to illustration elements...', file=sys.stderr, end="")
+        illustration.apply_css_classes()
+        print(f' done.', file=sys.stderr)
+
+    # Write out the *.svg.in intermediate files, if that was requested by CLI argument, and
+    # write out the final *.svg file, unless that was deactivated by CLI argument
     if write_intermediate_files:
-        print(f'Will save intermediate files to disk...', file=sys.stderr)
+        print(f'Will save intermediate files to disk.', file=sys.stderr)
         illustration.build_intermediates = True
         if write_final_files:
-            print(f'Writing illustration file...', file=sys.stderr)
+            print(f'Writing illustration file...', file=sys.stderr, end="")
             illustration.write()
+            print(f' done.', file=sys.stderr)
     else:
         if write_final_files:
-            print(f'Writing illustration file...', file=sys.stderr)
+            print(f'Writing illustration file...', file=sys.stderr, end="")
             illustration.write()
-                                    
-#DOCROOT = "/home/nate/code/opentype-shaping-documents/" #make argument
-#FONTDIR = illustrations.FONTDIR                         #make argument
-#print(f'Test: DOCROOT = {DOCROOT}', file=sys.stderr)    #put behind debug flag?
-#print(f'Test: FONTDIR = {FONTDIR}', file=sys.stderr)    #put behind debug flag? ## Do we actually NEED this??
-#ill = illustrations.Illustration(DOCROOT, DOCROOT + '/images/bengali/bengali-ccmp.yaml') #make filename an argument
-#ill.set_name("bengali-test")                            #not needed in production, make a debugging option?
-#ill.build()                                             #do always?
-#ill.apply_css_classes()                                 #make option?
-#ill.write()                                             #do always?
-                                                        #add write-intermediate-files option?
-                                                        
+            print(f' done.', file=sys.stderr)
+
+    # Success
+    return 0
+
 
 if __name__ == '__main__':
     import argparse
 
     ap = argparse.ArgumentParser(prog="build_svg.py")
-    ap.add_argument("--docroot", default=".") #replace with Pathlib get-cwd function
+    ap.add_argument("--docroot", default=".") #replace default "." with Pathlib get-cwd function
     ap.add_argument("--fontdir", default="images/example-fonts/")  # is this still needed?
     ap.add_argument("--yaml_descriptor")
     ap.add_argument("--custom_name", default=None)
