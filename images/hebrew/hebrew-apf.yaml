@@ -1,0 +1,18 @@
+name: hebrew-apf
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSerifHebrew-Regular.otf
+basecolor: 000000
+components:
+- before:
+    unicodes: 05d9,05b4
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -ccmp
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: fb1d
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +ccmp
+cssclasses: [c1, c0, arrow, c2]
