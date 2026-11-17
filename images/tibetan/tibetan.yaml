@@ -1,8 +1,0 @@
-name: tibetan
-GENERATOR: hb-view
-SCRIPTFONT: /usr/share/fonts/truetype/noto/NotoSansTibetan-Regular.ttf
-basecolor: #000000
-components:
-- syllable:
-    unicodes: 0f51,0f54,0f7a,0f0b,0f56,0f66,0f90,0fb2,0f74,0f53
-    margin: 2,16,2,16
