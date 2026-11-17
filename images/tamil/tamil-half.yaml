@@ -1,0 +1,20 @@
+name: tamil-half
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSerifTamil-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0b99,25cc,0bcd
+    font: /usr/share/fonts/truetype/noto/NotoSansTamil-Regular.ttf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -half,-mark
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0b99,0bcd
+    font: /usr/share/fonts/truetype/noto/NotoSansTamil-Regular.ttf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +half
+cssclasses: [c0, dc, c1, arrow, c2, c2]

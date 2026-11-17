@@ -1,0 +1,18 @@
+name: tamil-pres
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSerifTamil-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0bb6,0bcd,0bb0,0bc0
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -akhn
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0bb6,0bcd,0bb0,0bc0
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +akhn
+cssclasses: [c0, c1, c2, arrow, c3]
