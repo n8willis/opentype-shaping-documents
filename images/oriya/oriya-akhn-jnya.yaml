@@ -1,0 +1,18 @@
+name: oriya-akhn-jnya
+generator: hb-view
+font: /home/nate/SyncThing/fonts-external/temporary-and-testing/NotoSerifOriya-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0b1c,0b4d,0b1e
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -pres,-cjct,-blwf,-haln
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0b1c,0b4d,0b1e
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +pres,+blwf
+cssclasses: [c0, c1, c2, arrow, c3]

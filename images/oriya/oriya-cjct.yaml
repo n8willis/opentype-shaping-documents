@@ -1,0 +1,18 @@
+name: oriya-cjct
+generator: hb-view
+font: /home/nate/SyncThing/fonts-external/temporary-and-testing/NotoSerifOriya-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0b38,0bd4,0b2a,0b40
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -blwf,-akhn,-cjct
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0b38,0bd4,0b2a,0b40
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +cjct
+cssclasses: [c0, c1, c2, c3, arrow, c4, c3]

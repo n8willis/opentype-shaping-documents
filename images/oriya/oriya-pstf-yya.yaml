@@ -1,0 +1,20 @@
+name: oriya-pstf-yya
+generator: hb-view
+font: /home/nate/SyncThing/fonts-external/temporary-and-testing/NotoSerifOriya-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 25cc,0b4d,0b5f
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -pstf
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 25cc,0b4d,0b5f
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +pstf
+cssclasses: [dc, c0, c1, arrow, dc, c1]
+duplicates:
+- oriya-pstf-yya-1

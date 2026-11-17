@@ -1,0 +1,18 @@
+name: oriya-reph-position
+generator: hb-view
+font: /home/nate/SyncThing/fonts-external/temporary-and-testing/NotoSerifOriya-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0b30,0b4d,25cc,0b2a,0b4d,0b27,0b4d,0b30,0b4d,0b2f,0b3e,0b41
+    fontsize: 110
+    margin: 2,16,2,16
+    features: 
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0b30,0b4d,0b2a,0b4d,0b27,0b4d,0b30,0b4d,0b2f,0b3e,0b41
+    fontsize: 110
+    margin: 2,16,2,16
+    features: 
+cssclasses: [dc, c0, c1, c2, c3, c4, c5, c6, arrow, c1, c0, c2, c3, c4, c5, c6]

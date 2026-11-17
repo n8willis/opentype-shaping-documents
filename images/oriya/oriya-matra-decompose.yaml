@@ -1,0 +1,18 @@
+name: oriya-matra-decompose
+generator: hb-view
+font: /home/nate/SyncThing/fonts-external/temporary-and-testing/NotoSerifOriya-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0b4c
+    fontsize: 110
+    margin: 2,16,2,16
+    features: 
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0b47,25cc,0b57
+    fontsize: 110
+    margin: 2,16,2,16
+    features: 
+cssclasses: [c0, dc, c0, arrow, c1, dc, dc, c2]
