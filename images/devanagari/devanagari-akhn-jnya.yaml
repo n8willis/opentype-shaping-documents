@@ -1,0 +1,18 @@
+name: devanagari-akhn-jnya
+generator: hb-view
+font: images/example-fonts/NotoSerifDevanagari-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 091c,25cc,094d,091e
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,-akhn
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 091c,094d,091e
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,+akhn
+cssclasses: [c0, dc, c1, c2, arrow, c3]
