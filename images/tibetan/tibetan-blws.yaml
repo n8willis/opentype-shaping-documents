@@ -1,0 +1,18 @@
+name: tibetan-blws
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSansTibetan-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0f4a,0f91
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -blws
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0f4a,0f91
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +blws
+cssclasses: [c0, c1, arrow, c2]

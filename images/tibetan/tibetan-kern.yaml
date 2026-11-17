@@ -1,0 +1,18 @@
+name: tibetan-kern
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSansTibetan-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0f65,0f0b,0f62,0fa9
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -kern
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0f65,0f0b,0f62,0fa9
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +kern
+cssclasses: [c0, c1, c2, arrow, c0, c1, c2]

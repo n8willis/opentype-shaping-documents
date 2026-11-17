@@ -1,0 +1,18 @@
+name: tibetan-abvs
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSansTibetan-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0f49,0f7b,0f7e
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -abvs
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0f49,0f7b,0f7e
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +abvs
+cssclasses: [c0, c1, c2, arrow, c0, c3]
