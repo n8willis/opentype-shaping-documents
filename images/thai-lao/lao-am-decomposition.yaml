@@ -1,0 +1,20 @@
+name: lao-am-decomposition
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSerifThai-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 25cc,0eb3
+    font: /usr/share/fonts/truetype/noto/NotoSerifLao-Regular.ttf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -ccmp
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 25cc,0ecd,25cc,0eb2
+    font: /usr/share/fonts/truetype/noto/NotoSerifLao-Regular.ttf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +ccmp
+cssclasses: [dc, c0, c0, arrow, dc, c1, dc, c2]
