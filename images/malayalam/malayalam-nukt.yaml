@@ -1,0 +1,18 @@
+name: malayalam-nukt
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSerifMalayalam-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0d18,25cc,0323
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -mark
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0d18,0323
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +mark
+cssclasses: [c0, dc, c1, arrow, c2, c2]

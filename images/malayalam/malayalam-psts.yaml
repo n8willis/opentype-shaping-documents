@@ -1,0 +1,18 @@
+name: malayalam-psts
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSerifMalayalam-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0d35,0d4d,0d35
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -psts,-akhn
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0d35,0d4d,0d35
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +psts,+akhn
+cssclasses: [c0, c1, arrow, c2]
