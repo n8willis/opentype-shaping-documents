@@ -1,0 +1,18 @@
+name: myanmar-mark
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSansMyanmar-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 107e,108d
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -mark
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 107e,108d
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +mark
+cssclasses: [c0, c1, arrow, c0, c1]
