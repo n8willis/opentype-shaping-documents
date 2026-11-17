@@ -1,0 +1,12 @@
+name: syriac-dalath-rish
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSansSyriacEastern-Regular.ttf
+basecolor: 000000
+components:
+- SOLE_COMPONENT:
+    unicodes: 0715,072a,0716
+    fontsize: 110
+    margin: 2,16,2,16
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+cssclasses: [c0, c1, c2]

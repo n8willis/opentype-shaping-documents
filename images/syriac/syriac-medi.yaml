@@ -1,0 +1,20 @@
+name: syriac-medi
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSansSyriacEastern-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 25cc,0724,25cc
+    font: /usr/share/fonts/truetype/noto/NotoSansSyriacWestern-Regular.ttf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -medi
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 25cc,0724,25cc
+    font: /usr/share/fonts/truetype/noto/NotoSansSyriacWestern-Regular.ttf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +medi
+cssclasses: [c2, c1, c0, arrow, c2, c1, c0]

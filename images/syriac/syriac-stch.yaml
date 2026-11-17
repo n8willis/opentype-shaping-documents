@@ -1,0 +1,18 @@
+name: syriac-stch
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSansSyriacEastern-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0712,0732,070f,0728,0721,0735,0710
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -stch,-calt
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0712,0732,070f,0728,0721,0735,0710
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +stch
+cssclasses: [c3, c2, c1, c0, dc, arrow, c3, c2, c1, c0, c8, c7, c6, c5, c4, c9, c8, c7, c6, c5, c4]

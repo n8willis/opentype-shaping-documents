@@ -1,0 +1,20 @@
+name: syriac-fin2
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSansSyriacEastern-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0717,0710
+    font: /usr/share/fonts/truetype/noto/NotoSansSyriacWestern-Regular.ttf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -fin2
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0717,0710
+    font: /usr/share/fonts/truetype/noto/NotoSansSyriacWestern-Regular.ttf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +fin2
+cssclasses: [c2, c1, c0, arrow, c2, c1, c0]
