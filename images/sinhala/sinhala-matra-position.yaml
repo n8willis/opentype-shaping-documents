@@ -1,0 +1,18 @@
+name: sinhala-matra-position
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSerifSinhala-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 25cc,0dd9,0da0,0dca,0db1,0dca,200d,0daf,0dca,200d,0dbb,0dcf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: 
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0da0,0dca,0db1,0dca,200d,0daf,0dca,200d,0dbb,0ddc
+    fontsize: 110
+    margin: 2,16,2,16
+    features: 
+cssclasses: [c0, dc, c1, c2, c3, arrow, c1, c0, c2, c3]

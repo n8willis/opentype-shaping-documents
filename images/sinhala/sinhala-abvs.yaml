@@ -1,0 +1,18 @@
+name: sinhala-abvs
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSerifSinhala-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0db6,0dd3
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -abvs
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0db6,0dd3
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +abvs
+cssclasses: [c0, c1, arrow, c2]

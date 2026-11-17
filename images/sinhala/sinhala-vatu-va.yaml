@@ -1,0 +1,20 @@
+name: sinhala-vatu-va
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSerifSinhala-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 25cc,0dca,200d,0dba
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -vatu
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 25cc,0dca,200d,0dba
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +vatu
+cssclasses: [dc, c0, z, c1, arrow, dc, c1]
+duplicates:
+- sinhala-vatu-va-1

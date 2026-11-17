@@ -1,0 +1,18 @@
+name: sinhala-reph-position
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSerifSinhala-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0dbb,0dca,200d,25cc,0dad,0dca,200d,0dae,0dca,200d,0dba,0dd1
+    fontsize: 110
+    margin: 2,16,2,64
+    features: 
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0dbb,0dca,200d,0dad,0dca,200d,0dae,0dca,200d,0dba,0dd1
+    fontsize: 110
+    margin: 2,16,2,16
+    features: 
+cssclasses: [c0, dc, c1, c2, c3, arrow, c1, c2, c3, c0]
