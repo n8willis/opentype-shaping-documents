@@ -1,0 +1,13 @@
+name: hangul-decompose-after
+generator: hb-view
+font: /home/nate/SyncThing/fonts-external/temporary-and-testing/NotoSerifKR-Regular.otf
+basecolor: 000000
+components:
+- SOLE_COMPONENT:
+    unicodes: 3141,200b,3160,200b,3139
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -ljmo,-vjmo,-tjmo
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+cssclasses: [c0]

@@ -1,0 +1,18 @@
+name: hangul-ljmo
+generator: hb-view
+font: /home/nate/SyncThing/fonts-external/temporary-and-testing/NotoSerifKR-Regular.otf
+basecolor: 000000
+components:
+- before:
+    unicodes: 110f,200b,1169,200b,11bb
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -ljmo,-vjmo,-tjmo
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 110f,200b,1169,200b,11bb
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +ljmo,-vjmo,-tjmo
+cssclasses: [c0, z, c1, z, c2, arrow, c0, z, c1, z, c2]

@@ -1,0 +1,13 @@
+name: hangul-compose-before
+generator: hb-view
+font: /home/nate/SyncThing/fonts-external/temporary-and-testing/NotoSerifKR-Regular.otf
+basecolor: 000000
+components:
+- SOLE_COMPONENT:
+    unicodes: 1108,200b,1171,200b,11b8
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -ljmo,-vjmo,-tjmo
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+cssclasses: [c0]
