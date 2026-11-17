@@ -1,0 +1,18 @@
+name: kannada-reph-position
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSerifKannada-Regular.otf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0cb0,0ccd,25cc,0cad,0ccd,0cb3,0cc2
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +blwf
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0cb0,0ccd,0cad,0ccd,0cb3,0cc2
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +blwf
+cssclasses: [dc, c0, c1, c2, c3, arrow, c1, c2, c3, c0]
