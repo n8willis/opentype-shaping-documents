@@ -1,0 +1,18 @@
+name: arabic-dlig
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0644,0644,0647
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -dlig
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0644,0644,0647
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +dlig
+cssclasses: [c2, c1, c0, arrow, c3]

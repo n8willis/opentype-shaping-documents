@@ -1,0 +1,18 @@
+name: arabic-fina
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0626,200d,0628
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -fina
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0626,0628
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -fina
+cssclasses: [c3, c2, dc, c1, c0, arrow, c3, c2, c1, c0]

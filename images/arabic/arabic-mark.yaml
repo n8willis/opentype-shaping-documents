@@ -1,0 +1,20 @@
+name: arabic-mark
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0643,0653
+    font: /usr/share/fonts/truetype/noto/NotoNastaliqUrdu-Regular.ttf
+    fontsize: 110
+    margin: 2,32,2,32
+    features: -mark
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0643,0653
+    font: /usr/share/fonts/truetype/noto/NotoNastaliqUrdu-Regular.ttf
+    fontsize: 110
+    margin: 2,32,2,16
+    features: +mark
+cssclasses: [c1, z, c0, arrow, c1, z, c0]

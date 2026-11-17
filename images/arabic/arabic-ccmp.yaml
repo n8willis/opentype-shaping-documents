@@ -1,0 +1,18 @@
+name: arabic-ccmp
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 067e
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -ccmp
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 067e
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +ccmp
+cssclasses: [c0, arrow, c1, c2]
