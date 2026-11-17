@@ -1,0 +1,18 @@
+name: telugu-dist
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSerifTelugu-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0c19,0c44
+    fontsize: $FONTSIZE
+    margin: 2,16,2,16
+    features: -dist
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0c19,0c44
+    fontsize: $FONTSIZE
+    margin: 2,16,2,16
+    features: +dist
+cssclasses: [c0, c1, arrow, c0, c1]
