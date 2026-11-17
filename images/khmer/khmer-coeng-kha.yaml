@@ -1,0 +1,18 @@
+name: khmer-coeng-kha
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSerifKhmer-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 17d2,1783
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -blwf,-pstf
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 17d2,1783
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +blwf,+pstf
+cssclasses: [dc, c0, c1, arrow, dc, c1]

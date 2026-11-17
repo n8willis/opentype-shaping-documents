@@ -1,0 +1,18 @@
+name: khmer-blwf
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSerifKhmer-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 178c,25cc,17d2,17af
+    fontsize: 110
+    margin: 2,16,32,16
+    features: -blwf
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 178c,17d2,17af
+    fontsize: 110
+    margin: 2,16,32,16
+    features: +blwf
+cssclasses: [c0, dc, c1, c2, arrow, c0, c2]

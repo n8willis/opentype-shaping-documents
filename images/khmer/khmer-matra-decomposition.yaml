@@ -1,0 +1,18 @@
+name: khmer-matra-decomposition
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSerifKhmer-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 17c4
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -ccmp
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 17c1,25cc,17b6
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +ccmp,+psts
+cssclasses: [c0, dc, c0, arrow, c1, dc, dc, c2]

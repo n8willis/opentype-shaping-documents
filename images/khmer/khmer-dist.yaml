@@ -1,0 +1,18 @@
+name: khmer-dist
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSerifKhmer-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 179e,17d2,1798,179a,17bc
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -dist
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 179e,17d2,1798,179a,17bc
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +dist
+cssclasses: [c0, c1, c2, c3, arrow, c0, c1, c2, c3]
