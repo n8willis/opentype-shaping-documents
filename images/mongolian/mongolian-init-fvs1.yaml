@@ -1,0 +1,18 @@
+name: mongolian-init-fvs1
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSansMongolian-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 1821,180b,200d,0020,0020,0020,202f,180a,25cc
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 1821,180b,180a,25cc
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +init
+cssclasses: [c0, z, z, z, z, z, z, c1, dc, arrow, c0, c1, dc]
