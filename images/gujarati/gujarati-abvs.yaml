@@ -1,0 +1,18 @@
+name: gujarati-abvs
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSerifGujarati-Regular.otf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0ab0,0acd,0aa3,0abf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,-abvs
+- right-arrow:
+  - file: ./right-arrow.svg
+- after:
+    unicodes: 0ab0,0acd,0aa3,0abf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,+abvs
+cssclasses: [c0, c1, c2, arrow, c3, c1, c2]

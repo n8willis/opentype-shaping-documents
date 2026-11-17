@@ -1,0 +1,18 @@
+name: gujarati-half
+generator: hb-view
+font: /usr/share/fonts/truetype/noto/NotoSerifGujarati-Regular.otf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0aad,0acd,0ab0,25cc,0acd
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,-half
+- right-arrow:
+  - file: ./right-arrow.svg
+- after:
+    unicodes: 0aad,0acd,0ab0,0acd,25cc
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,+half
+cssclasses: [c0, dc, c1, arrow, c0, dc]
