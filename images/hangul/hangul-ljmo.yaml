@@ -1,6 +1,6 @@
 name: hangul-ljmo
 generator: hb-view
-font: /home/nate/SyncThing/fonts-external/temporary-and-testing/NotoSerifKR-Regular.otf
+font: images/example-fonts/NotoSerifKR-Regular.otf
 basecolor: 000000
 components:
 - before:
