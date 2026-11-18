@@ -1,6 +1,6 @@
 name: myanmar-dotted
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoSansMyanmar-Regular.ttf
+font: images/example-fonts/NotoSansMyanmar-Regular.ttf
 basecolor: 000000
 components:
 - before:
