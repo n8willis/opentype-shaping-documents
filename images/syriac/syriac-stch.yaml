@@ -1,6 +1,6 @@
 name: syriac-stch
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoSansSyriacEastern-Regular.ttf
+font: images/example-fonts/NotoSansSyriacEastern-Regular.ttf
 basecolor: 000000
 components:
 - before:

@@ -1,6 +1,6 @@
 name: syriac-fin3
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoSansSyriacWestern-Regular.ttf
+font: images/example-fonts/NotoSansSyriacWestern-Regular.ttf
 basecolor: 000000
 components:
 - before:

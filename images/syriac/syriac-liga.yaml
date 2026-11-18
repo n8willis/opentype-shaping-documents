@@ -1,6 +1,6 @@
 name: syriac-liga
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoSansSyriacEstrangela-Regular.ttf
+font: images/example-fonts/NotoSansSyriacEstrangela-Regular.ttf
 basecolor: 000000
 components:
 - before:
