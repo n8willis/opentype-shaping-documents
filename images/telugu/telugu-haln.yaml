@@ -5,14 +5,14 @@ basecolor: 000000
 components:
 - before:
     unicodes: 0c2f,0c4d
-    fontsize: $FONTSIZE
+    fontsize: 110
     margin: 2,16,2,16
     features: -haln
 - right-arrow:
     file: images/COMMON/right-arrow.svg
 - after:
     unicodes: 0c2f,0c4d
-    fontsize: $FONTSIZE
+    fontsize: 110
     margin: 2,16,2,16
     features: +haln
 cssclasses: [c0, c1, arrow, c2]
