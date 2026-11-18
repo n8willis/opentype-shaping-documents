@@ -1,11 +1,11 @@
 name: syriac-init
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoSansSyriacEastern-Regular.ttf
+font: /usr/share/fonts/truetype/noto/NotoSansSyriacEstrangela-Regular.ttf
 basecolor: 000000
 components:
 - before:
     unicodes: 0721,25cc
-    font: /usr/share/fonts/truetype/noto/NotoSansSyriacEstrangela-Regular.ttf
+    #font: /usr/share/fonts/truetype/noto/NotoSansSyriacEstrangela-Regular.ttf
     fontsize: 110
     margin: 2,16,2,16
     features: -init
@@ -13,7 +13,7 @@ components:
     file: images/COMMON/right-arrow.svg
 - after:
     unicodes: 0721,25cc
-    font: /usr/share/fonts/truetype/noto/NotoSansSyriacEstrangela-Regular.ttf
+    #font: /usr/share/fonts/truetype/noto/NotoSansSyriacEstrangela-Regular.ttf
     fontsize: 110
     margin: 2,16,2,16
     features: +init
