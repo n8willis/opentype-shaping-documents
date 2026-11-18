@@ -8,6 +8,4 @@ components:
     fontsize: 110
     margin: 2,16,2,16
     features: +ljmo,+vjmo,+tjmo
-- right-arrow:
-    file: images/COMMON/right-arrow.svg
 cssclasses: [c0]

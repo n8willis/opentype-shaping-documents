@@ -8,6 +8,4 @@ components:
     fontsize: 110
     margin: 2,16,2,16
     features: +mark
-- right-arrow:
-    file: images/COMMON/right-arrow.svg
 cssclasses: [dc, c0]

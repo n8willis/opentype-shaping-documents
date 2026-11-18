@@ -7,6 +7,5 @@ components:
     unicodes: 0f51,0f54,0f7a,0f0b,0f56,0f66,0f90,0fb2,0f74,0f53
     fontsize: 110
     margin: 2,16,2,16
-- right-arrow:
-    file: images/COMMON/right-arrow.svg
+    features: 
 cssclasses: [c0, c1, c2, c3, c4, c5, c6]
