@@ -1,6 +1,6 @@
 name: malayalam-nukt
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoSerifMalayalam-Regular.ttf
+font: images/example-fonts/NotoSerifMalayalam-Regular.ttf
 basecolor: 000000
 components:
 - before:

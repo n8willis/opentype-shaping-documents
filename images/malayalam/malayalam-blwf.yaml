@@ -1,6 +1,6 @@
 name: malayalam-blwf
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/Rachana-Regular.ttf
+font: images/example-fonts/Rachana-Regular.ttf
 basecolor: 000000
 components:
 - before:
