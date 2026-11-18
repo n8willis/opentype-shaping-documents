@@ -1,6 +1,6 @@
 name: telugu-half
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoSerifTelugu-Regular.ttf
+font: images/example-fonts/NotoSerifTelugu-Regular.ttf
 basecolor: 000000
 components:
 - before:
