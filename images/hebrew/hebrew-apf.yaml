@@ -1,6 +1,6 @@
 name: hebrew-apf
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoSerifHebrew-Regular.otf
+font: images/example-fonts/NotoSerifHebrew-Regular.otf
 basecolor: 000000
 components:
 - before:
