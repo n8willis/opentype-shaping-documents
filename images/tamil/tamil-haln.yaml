@@ -1,6 +1,6 @@
 name: tamil-haln
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoSansTamil-Regular.ttf
+font: images/example-fonts/NotoSansTamil-Regular.ttf
 basecolor: 000000
 components:
 - before:
