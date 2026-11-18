@@ -1,6 +1,9 @@
 name: tibetan-kern
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoSansTibetan-Regular.ttf
+font: images/example-fonts/NotoSerifTibetan-Regular.ttf
+# Noto Sans Tibetan, as used in the original builds, was renamed
+# to Noto Serif Tibetan, with no changes to the design.
+# Issue thread with more info: https://github.com/notofonts/tibetan/issues/39
 basecolor: 000000
 components:
 - before:
