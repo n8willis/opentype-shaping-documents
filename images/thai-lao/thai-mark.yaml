@@ -1,6 +1,6 @@
 name: thai-mark
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoSerifThai-Regular.ttf
+font: images/example-fonts/NotoSerifThai-Regular.ttf
 basecolor: 000000
 components:
 - before:

@@ -1,6 +1,6 @@
 name: lao-am-decomposition
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoSerifLao-Regular.ttf
+font: images/example-fonts/NotoSerifLao-Regular.ttf
 basecolor: 000000
 components:
 - before:
