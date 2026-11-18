@@ -1,6 +1,6 @@
 name: kannada-blwf
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoSerifKannada-Regular.otf
+font: images/example-fonts/NotoSerifKannada-Regular.otf
 basecolor: 000000
 components:
 - before:
