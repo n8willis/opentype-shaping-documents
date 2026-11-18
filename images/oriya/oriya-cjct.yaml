@@ -1,6 +1,6 @@
 name: oriya-cjct
 generator: hb-view
-font: /home/nate/SyncThing/fonts-external/temporary-and-testing/NotoSerifOriya-Regular.ttf
+font: images/example-fonts/NotoSerifOriya-Regular.ttf
 basecolor: 000000
 components:
 - before:
