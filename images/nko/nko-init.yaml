@@ -1,6 +1,6 @@
 name: nko-init
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoSansNKo-Regular.ttf
+font: images/example-fonts/NotoSansNKo-Regular.ttf
 basecolor: 000000
 components:
 - before:
