@@ -1,6 +1,6 @@
 name: arabic-fina
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf
+font: images/example-fonts/NotoNaskhArabic-Regular.ttf
 basecolor: 000000
 components:
 - before:

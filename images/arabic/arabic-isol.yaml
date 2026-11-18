@@ -1,6 +1,6 @@
 name: arabic-isol
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoNastaliqUrdu-Regular.ttf
+font: images/example-fonts/NotoNastaliqUrdu-Regular.ttf
 basecolor: 000000
 components:
 - before:
