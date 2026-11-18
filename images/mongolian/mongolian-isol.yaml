@@ -1,6 +1,6 @@
 name: mongolian-isol
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoSansMongolian-Regular.ttf
+font: images/example-fonts/NotoSansMongolian-Regular.ttf
 basecolor: 000000
 components:
 - before:
