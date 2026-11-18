@@ -1,6 +1,6 @@
 name: gujarati-akhn-jnya
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoSerifGujarati-Regular.otf
+font: images/example-fonts/NotoSerifGujarati-Regular.otf
 basecolor: 000000
 components:
 - before:
@@ -9,7 +9,7 @@ components:
     margin: 2,16,2,16
     features: -init,-akhn
 - right-arrow:
-  - file: ./right-arrow.svg
+    file: images/COMMON/right-arrow.svg
 - after:
     unicodes: 0a9c,0acd,0a9e
     fontsize: 110

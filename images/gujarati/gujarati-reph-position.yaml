@@ -1,6 +1,6 @@
 name: gujarati-reph-position
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoSerifGujarati-Regular.otf
+font: images/example-fonts/NotoSerifGujarati-Regular.otf
 basecolor: 000000
 components:
 - before:
@@ -9,7 +9,7 @@ components:
     margin: 2,16,2,16
     features: -init
 - right-arrow:
-  - file: ./right-arrow.svg
+    file: images/COMMON/right-arrow.svg
 - after:
     unicodes: 0ab0,0acd,0aab,0acd,0aa8,0acd,0a9a,0ac2
     fontsize: 110
