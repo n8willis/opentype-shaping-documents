@@ -1,6 +1,6 @@
 name: khmer-blws
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoSerifKhmer-Regular.ttf
+font: images/example-fonts/NotoSerifKhmer-Regular.ttf
 basecolor: 000000
 components:
 - before:
