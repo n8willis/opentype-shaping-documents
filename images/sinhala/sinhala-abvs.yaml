@@ -1,6 +1,6 @@
 name: sinhala-abvs
 generator: hb-view
-font: /usr/share/fonts/truetype/noto/NotoSerifSinhala-Regular.ttf
+font: images/example-fonts/NotoSerifSinhala-Regular.ttf
 basecolor: 000000
 components:
 - before:
