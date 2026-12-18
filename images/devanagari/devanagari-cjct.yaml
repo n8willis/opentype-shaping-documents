@@ -1,17 +1,17 @@
 name: devanagari-cjct
 generator: hb-view
-font: images/example-fonts/NotoSerifDevanagari-Regular.ttf
+font: images/example-fonts/TiroDevanagariHindi-Regular.ttf
 basecolor: 000000
 components:
 - before:
-    unicodes: 0922,25cc,094d,0922
+    unicodes: 0926,25cc,094d,092d
     fontsize: 110
     margin: 2,16,2,16
     features: -init,-pres
 - right-arrow:
     file: images/COMMON/right-arrow.svg
 - after:
-    unicodes: 0922,094d,0922
+    unicodes: 0926,094d,092d
     fontsize: 110
     margin: 2,16,2,16
     features: -init,+pres

@@ -1,17 +1,17 @@
 name: devanagari-blws
 generator: hb-view
-font: images/example-fonts/NotoSerifDevanagari-Regular.ttf
+font: images/example-fonts/TiroDevanagariHindi-Regular.ttf
 basecolor: 000000
 components:
 - before:
-    unicodes: 0939,0944
+    unicodes: 0939,0943
     fontsize: 110
     margin: 2,16,2,16
     features: -init,-blws
 - right-arrow:
     file: images/COMMON/right-arrow.svg
 - after:
-    unicodes: 0939,0944
+    unicodes: 0939,0943
     fontsize: 110
     margin: 2,16,2,16
     features: -init,+blws

@@ -1,6 +1,6 @@
 name: devanagari-vatu
 generator: hb-view
-font: images/example-fonts/NotoSerifDevanagari-Regular.ttf
+font: images/example-fonts/Eczar-Regular.ttf
 basecolor: 000000
 components:
 - before:

@@ -1,17 +1,17 @@
 name: devanagari-nukt
 generator: hb-view
-font: images/example-fonts/NotoSerifDevanagari-Regular.ttf
+font: images/example-fonts/TiroDevanagariHindi-Regular.ttf
 basecolor: 000000
 components:
 - before:
-    unicodes: 092b,25cc,093c
+    unicodes: 0917,25cc,093c
     fontsize: 110
     margin: 2,16,2,16
     features: -init,-nukt
 - right-arrow:
     file: images/COMMON/right-arrow.svg
 - after:
-    unicodes: 092b,093c
+    unicodes: 0917,093c
     fontsize: 110
     margin: 2,16,2,16
     features: -init,+nukt

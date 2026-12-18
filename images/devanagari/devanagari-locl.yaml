@@ -1,0 +1,19 @@
+name: devanagari-locl
+generator: hb-view
+font: images/example-fonts/Eczar-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0936
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,-locl
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0936
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,+locl
+    language: mr
+cssclasses: [c0, arrow, c0]

@@ -1,0 +1,20 @@
+name: devanagari-ccmp
+generator: hb-view
+font: images/example-fonts/AnnapurnaSIL-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 25cc,0941,093c
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,-ccmp
+    language: ne
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 25cc,0941,093c
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,+ccmp
+    language: ne
+cssclasses: [c0, c1, arrow, c2]
