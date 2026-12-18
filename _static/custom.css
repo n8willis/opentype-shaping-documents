@@ -311,8 +311,8 @@ svg.shaping-demo {
     stroke-width: 0%;
 }
 /* c-miscount: catch CSS-glyph miscounts in testing */
-.shaping-demo.color-svg .c-miscount {
-    fill: #CC1111;
+.shaping-demo.greyscale-svg .c-miscount {
+    fill: #000000;
     stroke: #882222;
     stroke-width: 1px;
 }

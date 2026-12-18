@@ -1,4 +1,4 @@
-#!/usr/bin/python3
+#!/usr/bin/env python
 # SPDX-FileCopyrightText: Copyright 2026 Nathan Willis
 #
 # SPDX-License-Identifier: BSD-2-Clause
@@ -50,18 +50,32 @@
    file in the document set.
 
    Arguments:
-       docroot (default = ".") - the root directory of the documentation set
-       yaml_descriptor - the YAML describing the image. This is expected to be a file-like object
-       custom_name (default=None) - optional; a custom name to apply to the output file. By default, the name will
-                                    be derived from the yaml-descriptor
-       apply_css_classes (default=True) - boolean indicating whether or not CSS classes should be assigned to the
-                                    glyph-level elements in the SVG output
-       write_intermediate_files (default=False) - boolean indicating whether or not the intermediate glyph-component
-                                    images should be saved as output. If `True`, these intermediate files will be
-                                    saved under filenames corresponding to the component names as listed in the YAML
-                                    descriptor, with the filename extension `.svg.in`
-       write_final_files (default=True) - boolean indicating whether or not the final, composited output files should
-                                    be saved
+       --docroot (default = ".") - the root directory of the documentation set
+
+       --yaml-descriptor - the YAML describing the image. This is expected to be a file-like object
+
+       --custom-name (default = None) - optional; a custom name to apply to the output file. By default,
+                                        the name will be derived from the yaml-descriptor
+
+       --override-font (default = None) - optional; specify a binary font file to be used to generate
+                                          the glyph components in the illustration, overriding whatever
+                                          font file is referenced in the YAML descriptor. This can be
+                                          useful for comparing alternative fonts.
+
+       --apply-css-classes (default) - boolean indicating whether or not CSS classes should be assigned
+       --no-apply-css-classes          to the glyph-level elements in the SVG output
+
+       --prepend-element-ids (default) - boolean indicating whether or not the SVG output saved to files
+       --no-prepend-element-ids          should have unique prefixes added to every `id` attribute.
+
+       --write-intermediate-files              - boolean indicating whether or not the intermediate
+       --no-write-intermediate-files (default)   glyph-component images should be saved as output. If
+                                                 true, these intermediate files will be saved under
+                                                 filenames corresponding to the component names as listed
+                                                 in the YAML descriptor, with the filename extension `.svg.in`
+
+       --write-final-files (default) - boolean indicating whether or not the final, composited output
+       --no-write-final-files          files should be saved.
 """
 import sys
 
@@ -70,7 +84,7 @@ from pathlib import Path
 import _ext.illustrations as ill
 
 
-def main(docroot, yaml_descriptor, output_dir=None, custom_name=None, apply_css_classes=True, write_intermediate_files=False, write_final_files=True):
+def main(docroot, yaml_descriptor, output_dir=None, custom_name=None, override_font=None, apply_css_classes=True, prepend_element_ids=True, write_intermediate_files=False, write_final_files=True):
 
     # Test if docroot exists / is a valid path
     if not Path(docroot).exists():
@@ -99,9 +113,20 @@ def main(docroot, yaml_descriptor, output_dir=None, custom_name=None, apply_css_
     outputpath = Path(output_dir)
     outputpath = outputpath.resolve()
             
+            
     # Instantiate the illustration from its YAML definition
     print(f'Working from document root {docrootpath}, loading illustration definition {yamlpath} ...', file=sys.stderr)
     illustration = ill.Illustration(docrootpath, yamlpath)
+
+    
+    # If an override font was requested, test if it exists
+    if override_font:
+        print(f'Override font requested...')
+        if not Path(override_font).exists():
+            raise OSError(f'The override-font argument "{override_font}" could not be located.')
+        else:
+            print(f'Will build glyphs with override font "{override_font}".')
+            illustration.set_font(override_font)
 
     # Handle any custom-name request
     if custom_name:
@@ -128,12 +153,14 @@ def main(docroot, yaml_descriptor, output_dir=None, custom_name=None, apply_css_
         illustration.build_intermediates = True
         if write_final_files:
             print(f'Writing illustration file...', file=sys.stderr, end="")
-            illustration.write(output_dir=outputpath) # add output_dir 
+            print(f'Value of prepend_element_ids = {prepend_element_ids} ...', file=sys.stderr)
+            illustration.write(output_dir=outputpath, prepend_elementIDs=prepend_element_ids) # add output_dir 
             print(f' done.', file=sys.stderr)
     else:
         if write_final_files:
             print(f'Writing illustration file...', file=sys.stderr, end="")
-            illustration.write(output_dir=outputpath)
+            print(f'Value of prepend_element_ids = {type(prepend_element_ids)}:{prepend_element_ids} ...', file=sys.stderr)
+            illustration.write(output_dir=outputpath, prepend_elementIDs=prepend_element_ids)
             print(f' done.', file=sys.stderr)
 
     # Success
@@ -145,18 +172,23 @@ if __name__ == '__main__':
 
     ap = argparse.ArgumentParser(prog="build_svg.py")
     ap.add_argument("--docroot", default=".") #replace default "." with Pathlib's cwd() function?
-    ap.add_argument("--yaml_descriptor", required=True)
-    ap.add_argument("--output_dir", default=None)
-    ap.add_argument("--custom_name", default=None)
-    ap.add_argument("--apply_css_classes", default=True)
-    ap.add_argument("--write_intermediate_files", default=False)
-    ap.add_argument("--write_final_files", default=True)
+    ap.add_argument("--yaml-descriptor", required=True)
+    ap.add_argument("--output-dir", default=None)
+    ap.add_argument("--custom-name", default=None)
+    ap.add_argument("--override-font", default=None)
+    ap.add_argument("--apply-css-classes", default=True, action=argparse.BooleanOptionalAction)
+    ap.add_argument("--prepend-element-ids", default=True, action=argparse.BooleanOptionalAction)
+    ap.add_argument("--write-intermediate-files", default=False, action=argparse.BooleanOptionalAction)
+    ap.add_argument("--write-final-files", default=True, action=argparse.BooleanOptionalAction)
+    
     args = ap.parse_args()
 
     main(args.docroot,
          args.yaml_descriptor,
          args.output_dir,
          args.custom_name,
+         args.override_font,
          args.apply_css_classes,
+         args.prepend_element_ids,
          args.write_intermediate_files,
          args.write_final_files)
