@@ -1491,12 +1491,12 @@ the shaping engine must test:
     flagged for potential `half` substitutions.
 
 :::{figure-md}
-![Half-form formation](/images/bengali/bengali-half-ka.svg "Half-form formation"){.shaping-demo .inline-svg .greyscale-svg #bengali-half-ka}
+![Half-form formation](/images/bengali/bengali-half.svg "Half-form formation"){.shaping-demo .inline-svg .greyscale-svg #bengali-half}
 
 Half-form formation
 :::
 
-```{svg-color-toggle-button} bengali-half-ka
+```{svg-color-toggle-button} bengali-half
 ```
 
 #### Stage 3, step 10: pstf ####

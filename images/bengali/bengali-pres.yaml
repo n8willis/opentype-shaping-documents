@@ -1,16 +1,18 @@
 name: bengali-pres
-GENERATOR: hb-view
-FONT: TiroBangla-Regular.ttf
+generator: hb-view
+font: images/example-fonts/TiroBangla-Regular.ttf
 basecolor: 000000
 components:
 - before:
     unicodes: 099f,09bf
+    fontsize: 110
     margin: 2,16,2,16
     features: -init,-pres
 - right-arrow:
-    file: right-arrow.svg
+    file: images/COMMON/right-arrow.svg
 - after:
     unicodes: 099f,09bf
+    fontsize: 110
     margin: 2,16,2,16
     features: -init,+pres
 cssclasses: [c0, c1, arrow, c0, c1]

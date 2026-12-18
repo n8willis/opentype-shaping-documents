@@ -1,17 +1,19 @@
 name: bengali-locl
-GENERATOR: hb-view
-FONT: TiroBangla-Regular.ttf
+generator: hb-view
+font: images/example-fonts/TiroBangla-Regular.ttf
 basecolor: 000000
 components:
 - before:
     unicodes: 09aa,09a6,09cd,09af,0964
+    fontsize: 110
     options: --preserve-default-ignorables
     margin: 2,16,2,16
     features: +init
 - right-arrow:
-    file: right-arrow.svg
+    file: images/COMMON/right-arrow.svg
 - after:
     unicodes: 09aa,09a6,09cd,09af,0964
+    fontsize: 110
     margin: 2,16,2,16
     features: +init,+ss01
 cssclasses: [c0, c1, c2, c3, arrow, c0, c1, c2, c3]

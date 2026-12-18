@@ -1,16 +1,18 @@
 name: bengali-cjct
-GENERATOR: hb-view
-FONT: TiroBangla-Regular.ttf
+generator: hb-view
+font: images/example-fonts/TiroBangla-Regular.ttf
 basecolor: 000000
 components:
 - before:
     unicodes: 09aa,25cc,09cd,09a4,25cc
+    fontsize: 110
     margin: 2,16,2,16
     features: -init,-cjct
 - right-arrow:
-    file: right-arrow.svg
+    file: images/COMMON/right-arrow.svg
 - after:
     unicodes: 09aa,09cd,09a4,25cc
+    fontsize: 110
     margin: 2,16,2,16
     features: -init,+cjct
-cssclasses: [c0, dc, c1, c2, dc, arrow, c0, c1]
+cssclasses: [c0, dc, c1, c2, dc, arrow, c3, dc]

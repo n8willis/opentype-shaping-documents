@@ -1,18 +1,20 @@
 name: bengali-dist
-GENERATOR: hb-view
-FONT: TiroBangla-Regular.ttf
+generator: hb-view
+font: images/example-fonts/TiroBangla-Regular.ttf
 basecolor: 000000
 components:
 - before:
     unicodes: 0985,09fc,2009,2009,098f
+    fontsize: 110
     options: --preserve-default-ignorables
     margin: 2,16,2,16
     features: -init,-dist
 - right-arrow:
-    file: right-arrow.svg
+    file: images/COMMON/right-arrow.svg
 - after:
     # This example is sub-optimal
     unicodes: 0985,09fc,098f
+    fontsize: 110
     margin: 2,16,2,16
     features: -init,+dist
 cssclasses: [c0, c1, dc, dc, c2, arrow, c0, c1, c2]

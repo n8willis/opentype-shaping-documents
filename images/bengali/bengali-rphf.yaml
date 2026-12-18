@@ -1,16 +1,18 @@
 name: bengali-rphf
-GENERATOR: hb-view
-FONT: TiroBangla-Regular.ttf
+generator: hb-view
+font: images/example-fonts/TiroBangla-Regular.ttf
 basecolor: 000000
 components:
 - before:
     unicodes: 09b0,25cc,09cd
+    fontsize: 110
     margin: 2,16,2,16
     features: -init,-rphf
 - right-arrow:
-    file: right-arrow.svg
+    file: images/COMMON/right-arrow.svg
 - after:
     unicodes: 09b0,09cd,25cc
+    fontsize: 110
     margin: 2,16,2,16
     features: -init,+rphf
 cssclasses: [c0, dc, c1, arrow, dc, c0]
