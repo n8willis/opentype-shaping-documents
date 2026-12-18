@@ -1,18 +1,18 @@
 name: gujarati-blwm
 generator: hb-view
-font: images/example-fonts/NotoSerifGujarati-Regular.otf
+font: images/example-fonts/Rasa-Regular.ttf
 basecolor: 000000
 components:
 - before:
     unicodes: 0a9b,0acd,0ab0,0ae3
     fontsize: 110
-    margin: 2,48,16,16
+    margin: 2,16,32,16
     features: -init,-blwm
 - right-arrow:
     file: images/COMMON/right-arrow.svg
 - after:
     unicodes: 0a9b,0acd,0ab0,0ae3
     fontsize: 110
-    margin: 2,16,16,16
+    margin: 2,16,32,16
     features: -init,+blwm
-cssclasses: [c0, c1, arrow, c0, c1]
+cssclasses: [c0, c1, c2, arrow, c0, c1, c2]

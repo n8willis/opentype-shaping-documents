@@ -1,6 +1,6 @@
 name: gujarati-rphf
 generator: hb-view
-font: images/example-fonts/NotoSerifGujarati-Regular.otf
+font: images/example-fonts/Rasa-Regular.ttf
 basecolor: 000000
 components:
 - before:

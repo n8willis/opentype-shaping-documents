@@ -1,17 +1,17 @@
 name: gujarati-abvm
 generator: hb-view
-font: images/example-fonts/NotoSerifGujarati-Regular.otf
+font: images/example-fonts/Rasa-Regular.ttf
 basecolor: 000000
 components:
 - before:
-    unicodes: 0ab0,0acd,0ab9
+    unicodes: 0a8a,0a81
     fontsize: 110
     margin: 2,16,2,16
-    features: -init,-abvm
+    features: -init,-abvm,-mark
 - right-arrow:
     file: images/COMMON/right-arrow.svg
 - after:
-    unicodes: 0ab0,0acd,0ab9
+    unicodes: 0a8a,0a81
     fontsize: 110
     margin: 2,16,2,16
     features: -init,+abvm

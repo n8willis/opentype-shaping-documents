@@ -1,0 +1,19 @@
+name: gujarati-locl
+generator: hb-view
+font: images/example-fonts/Rasa-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 20b9
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,-locl
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 20b9
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,+locl
+    script: gujr
+cssclasses: [c0, dc, c0]

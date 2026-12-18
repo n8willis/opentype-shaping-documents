@@ -1,0 +1,21 @@
+name: gujarati-ccmp
+generator: hb-view
+font: images/example-fonts/Rasa-Regular.ttf
+# simulating this feature because no `ccmp` exists in the font....
+# the example chosen is believed to be plausible because of
+# alternates/combinations for the top component.
+basecolor: 000000
+components:
+- before:
+    unicodes: 0acb
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0acb
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init
+cssclasses: [dc, c0, arrow, dc, c1, dc, c2]

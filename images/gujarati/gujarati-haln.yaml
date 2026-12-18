@@ -1,18 +1,20 @@
 name: gujarati-haln
 generator: hb-view
-font: images/example-fonts/NotoSerifGujarati-Regular.otf
+font: images/example-fonts/Rasa-Regular.ttf
+# simulating with a mark-attachment that demonstrates non-default
+# positioning, because no `haln` feature exists in the font
 basecolor: 000000
 components:
 - before:
-    unicodes: 0aa0,0acd
+    unicodes: 0a9d,0acd
     fontsize: 110
     margin: 2,24,2,16
     features: -init,-haln,-blwm
 - right-arrow:
     file: images/COMMON/right-arrow.svg
 - after:
-    unicodes: 0aa0,0acd
+    unicodes: 0a9d,0acd
     fontsize: 110
     margin: 2,16,2,16
     features: -init,+haln,+blwm
-cssclasses: [c0, c1, arrow, c2]
+cssclasses: [c0, c1, arrow, c2, c2]

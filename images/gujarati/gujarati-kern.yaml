@@ -1,0 +1,19 @@
+name: gujarati-kern
+generator: hb-view
+font: images/example-fonts/Rasa-Regular.ttf
+# simulating this feature with a `dist` case because no `kern` exists in the font
+basecolor: 000000
+components:
+- before:
+    unicodes: 0aa6,201d
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,-dist
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0aa6,201d
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,+dist
+cssclasses: [c0, c1, arrow, c0, c1]

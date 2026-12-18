@@ -1,6 +1,6 @@
 name: gujarati-matra-decompose
 generator: hb-view
-font: images/example-fonts/NotoSerifGujarati-Regular.otf
+font: images/example-fonts/Rasa-Regular.ttf
 basecolor: 000000
 components:
 - before:
@@ -15,4 +15,4 @@ components:
     fontsize: 110
     margin: 2,16,2,16
     features: -init
-cssclasses: [dc, c0, arrow, dc, c1, dc, c2]
+cssclasses: [dc, c0, c0, arrow, dc, c1, dc, c2]
