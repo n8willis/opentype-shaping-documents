@@ -1,0 +1,11 @@
+name: hangul-lv-syllable
+generator: hb-view
+font: images/example-fonts/NotoSerifKR-Regular.otf
+basecolor: 000000
+components:
+- SOLE_COMPONENT:
+    unicodes: 110e,1166
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +ljmo,+vjmo,+tjmo
+cssclasses: [c0]

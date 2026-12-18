@@ -1,0 +1,21 @@
+name: oriya-blwf-ra
+generator: hb-view
+font: images/example-fonts/NotoSerifOriya-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 25cc,0b4d,0b30
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -pstf
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 25cc,0b4d,0b30
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +pstf
+cssclasses: [dc, c0, c1, arrow, dc, c1]
+duplicates:
+- oriya-blwf-ra-1
+- oriya-blwf-ra-2

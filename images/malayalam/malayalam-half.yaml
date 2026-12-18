@@ -1,0 +1,18 @@
+name: malayalam-half
+generator: hb-view
+font: images/example-fonts/NotoSerifMalayalam-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0d15,0d4d,2005,200d
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +half
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0d15,0d4d,200d
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +half
+cssclasses: [c0, c1, c2, z, arrow, c0, c1, c2]

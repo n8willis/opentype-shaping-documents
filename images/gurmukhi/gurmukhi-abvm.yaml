@@ -1,0 +1,18 @@
+name: gurmukhi-abvm
+generator: hb-view
+font: images/example-fonts/NotoSerifGurmukhi-Regular.otf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0a20,0a48
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,-abvm
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0a20,0a48
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,+abvm
+cssclasses: [c0, c1, arrow, c0, c1]

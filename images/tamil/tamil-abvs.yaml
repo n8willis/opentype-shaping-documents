@@ -1,0 +1,20 @@
+name: tamil-abvs
+generator: hb-view
+font: images/example-fonts/NotoSerifTamil-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0baf,0bc0
+    font: /usr/share/fonts/truetype/noto/NotoSansTamil-Regular.ttf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -abvs
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0baf,0bc0
+    font: /usr/share/fonts/truetype/noto/NotoSansTamil-Regular.ttf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +abvs
+cssclasses: [c0, c1, arrow, c2]

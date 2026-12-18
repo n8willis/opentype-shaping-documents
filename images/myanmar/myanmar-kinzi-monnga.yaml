@@ -1,0 +1,18 @@
+name: myanmar-kinzi-monnga
+generator: hb-view
+font: images/example-fonts/NotoSansMyanmar-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 105a,200c,103a,1039,25cc
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -rphf,-abvs
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 105a,103a,1039,25cc
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +rphf
+cssclasses: [c0, z, dc, c1, dc, c2, dc, arrow, dc, c0]

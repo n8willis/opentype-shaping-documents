@@ -1,0 +1,19 @@
+name: bengali-ccmp
+generator: hb-view
+font: images/example-fonts/TiroBangla-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 09dd
+    fontsize: 110
+    options: --preserve-default-ignorables
+    margin: 2,16,2,16
+    features: -init
+- right-arrow:
+    file: images/bengali/right-arrow.svg
+- after:
+    unicodes: 09a2,09bc
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,-nukt
+cssclasses: [c0, arrow, c1, c2]

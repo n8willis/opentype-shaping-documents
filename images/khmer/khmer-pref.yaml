@@ -1,0 +1,20 @@
+name: khmer-pref
+generator: hb-view
+font: images/example-fonts/NotoSerifKhmer-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 1786,25cc,17d2,179a
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -pref
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 1786,17d2,179a
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +pref
+cssclasses: [c0, c1, c2, dc, arrow, c2, c0]
+duplicates:
+- khmer-pref-1

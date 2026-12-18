@@ -1,0 +1,18 @@
+name: khmer-psts
+generator: hb-view
+font: images/example-fonts/NotoSerifKhmer-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 1787,17d2,1785,17d2,1788
+    fontsize: 110
+    margin: 2,16,48,16
+    features: -psts
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 1787,17d2,1785,17d2,1788
+    fontsize: 110
+    margin: 2,16,48,16
+    features: +psts
+cssclasses: [c0, c1, c2, arrow, c0, c1, c2]

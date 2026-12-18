@@ -1,0 +1,18 @@
+name: kannada-psts
+generator: hb-view
+font: images/example-fonts/NotoSerifKannada-Regular.otf
+basecolor: 000000
+components:
+- before:
+    unicodes: 25cc,0ca4,0cbf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -pres,-psts
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 25cc,0ca4,0cbf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +pres,+psts
+cssclasses: [dc, c0, c1, arrow, dc, c2]

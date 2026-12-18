@@ -1,0 +1,18 @@
+name: mongolian-fina-fvs2
+generator: hb-view
+font: images/example-fonts/NotoSansMongolian-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 25cc,180a,1830,180c
+    fontsize: 110
+    margin: 2,112,2,16
+    features: -fina
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 25cc,180a,1830,180c
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +fina
+cssclasses: [dc, c0, c1, z, arrow, dc, c0, c1]

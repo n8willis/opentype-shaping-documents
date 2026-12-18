@@ -1,0 +1,18 @@
+name: mongolian-rlig
+generator: hb-view
+font: images/example-fonts/NotoSansMongolian-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 182a,1820
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -rlig
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 182a,1820
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +rlig
+cssclasses: [c0, c1, arrow, c2]

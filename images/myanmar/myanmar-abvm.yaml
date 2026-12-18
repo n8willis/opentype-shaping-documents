@@ -1,0 +1,18 @@
+name: myanmar-abvm
+generator: hb-view
+font: images/example-fonts/NotoSansMyanmar-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 1004,103a,1039,1008
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -mark
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 1004,103a,1039,1008
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +mark
+cssclasses: [c0, c1, arrow, c0, c1]

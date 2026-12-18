@@ -1,0 +1,11 @@
+name: khmer-robat
+generator: hb-view
+font: images/example-fonts/NotoSerifKhmer-Regular.ttf
+basecolor: 000000
+components:
+- SOLE_COMPONENT:
+    unicodes: 25cc,17cc
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +mark
+cssclasses: [dc, c0]

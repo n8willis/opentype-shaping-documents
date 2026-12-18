@@ -1,0 +1,18 @@
+name: sinhala-akhn-ligature
+generator: hb-view
+font: images/example-fonts/NotoSerifSinhala-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0d9a,25cc,0dca,200d,0dc2
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -akhn
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0d9a,0dca,200d,0dc2
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +akhn
+cssclasses: [c0, dc, c1, z, c2, arrow, c3]

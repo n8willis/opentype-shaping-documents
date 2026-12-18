@@ -1,0 +1,20 @@
+name: arabic-calt
+generator: hb-view
+font: images/example-fonts/NotoNastaliqUrdu-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 062d,0645
+    #font: /usr/share/fonts/truetype/noto/NotoNastaliqUrdu-Regular.ttf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -liga,-rlig
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 062d,0645
+    #font: /usr/share/fonts/truetype/noto/NotoNastaliqUrdu-Regular.ttf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +liga,+rlig
+cssclasses: [c1, c0, arrow, c1, z, c0]
