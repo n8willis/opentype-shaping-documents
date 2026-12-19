@@ -1,0 +1,18 @@
+name: telugu-half
+generator: hb-view
+font: images/example-fonts/NotoSerifTelugu-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0c22,25cc,0c4d,200d
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -half,-haln
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0c22,0c4d,200d
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +half
+cssclasses: [c0, dc, c1, z, arrow, c0, c1]

@@ -310,6 +310,12 @@ svg.shaping-demo {
     fill: #000000;
     stroke-width: 0%;
 }
+/* c-miscount: catch CSS-glyph miscounts in testing */
+.shaping-demo.greyscale-svg .c-miscount {
+    fill: #000000;
+    stroke: #882222;
+    stroke-width: 1px;
+}
 
 /* Colorized               */
 /* dc: dotted-circle       */
@@ -377,6 +383,12 @@ svg.shaping-demo {
 .shaping-demo.color-svg .c9 {
     fill: #316395;
     stroke-width: 0%;
+}
+/* c-miscount: catch CSS-glyph miscounts in testing */
+.shaping-demo.color-svg .c-miscount {
+    fill: #CC1111;
+    stroke: #882211;
+    stroke-width: 1px;
 }
 
 button.svg-color-toggle-button {

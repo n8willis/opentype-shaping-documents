@@ -1,0 +1,16 @@
+name: kannada-matra-decomposition
+generator: hb-view
+font: images/example-fonts/NotoSerifKannada-Regular.otf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0cc8
+    fontsize: 110
+    margin: 2,16,2,16
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0cc6,25cc,0cd6
+    fontsize: 110
+    margin: 2,16,2,16
+cssclasses: [dc, c0, c0, arrow, dc, c1, dc, c2]

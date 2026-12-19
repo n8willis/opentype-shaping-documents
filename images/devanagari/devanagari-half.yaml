@@ -1,0 +1,18 @@
+name: devanagari-half
+generator: hb-view
+font: images/example-fonts/TiroDevanagariHindi-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 091d,094d,25cc
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,-half
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 091d,094d,25cc
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,+half
+cssclasses: [c0, c1, dc, arrow, dc]

@@ -1,0 +1,18 @@
+name: bengali-haln
+generator: hb-view
+font: images/example-fonts/BalooDa2-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 09dc,09cd
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,-haln
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 09dc,09cd
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,+haln
+cssclasses: [c0, c1, arrow, c2]

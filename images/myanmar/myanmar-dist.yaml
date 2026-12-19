@@ -1,0 +1,18 @@
+name: myanmar-dist
+generator: hb-view
+font: images/example-fonts/NotoSansMyanmar-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 101b,102b,103a,100f,103c
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -kern
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 101b,102b,103a,100f,103c
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +kern
+cssclasses: [c0, c1, c2, c3, arrow, c0, c1, c2, c3]

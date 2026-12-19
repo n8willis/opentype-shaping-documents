@@ -1,0 +1,18 @@
+name: oriya-haln
+generator: hb-view
+font: images/example-fonts/NotoSerifOriya-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0b1d,0b4d
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -haln,-blwm
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0b1d,0b4d
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +haln,+blwm
+cssclasses: [c0, c1, arrow, c2, c2]

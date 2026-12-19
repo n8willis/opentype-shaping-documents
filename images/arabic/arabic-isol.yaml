@@ -1,0 +1,20 @@
+name: arabic-isol
+generator: hb-view
+font: images/example-fonts/NotoNastaliqUrdu-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0647
+    #font: /usr/share/fonts/truetype/noto/NotoNastaliqUrdu-Regular.ttf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -isol
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0647
+    #font: /usr/share/fonts/truetype/noto/NotoNastaliqUrdu-Regular.ttf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +isol
+cssclasses: [c0, arrow, c0]

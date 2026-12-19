@@ -1,0 +1,18 @@
+name: sinhala-pstf
+generator: hb-view
+font: images/example-fonts/NotoSerifSinhala-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0dde
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -pstf
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0ddf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +pstf
+cssclasses: [c0, dc, c1, arrow, dc, c2]

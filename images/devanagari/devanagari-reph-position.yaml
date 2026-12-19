@@ -1,0 +1,18 @@
+name: devanagari-reph-position
+generator: hb-view
+font: images/example-fonts/TiroDevanagariHindi-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0930,094d,25cc,092f,094d,0932,094d,092e,094d,0930
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0930,094d,092f,094d,0932,094d,092e,094d,0930
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init
+cssclasses: [dc, c0, c1, c2, c3, arrow, c1, c2, c3, c0]

@@ -1,0 +1,18 @@
+name: malayalam-repha-position
+generator: hb-view
+font: images/example-fonts/NotoSerifMalayalam-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0d4e,200d,0d23,0d4d,200d,0d21,0d41
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +akhn,-abvm,-mark
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0d4e,0d23,0d4d,200d,0d21,0d41
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +akhn,+abvm,+mark
+cssclasses: [dc, c0, z, c1, c2, c3, arrow, c1, c2, c0, c3]

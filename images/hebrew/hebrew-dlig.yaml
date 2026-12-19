@@ -1,0 +1,18 @@
+name: hebrew-dlig
+generator: hb-view
+font: images/example-fonts/NotoSerifHebrew-Regular.otf
+basecolor: 000000
+components:
+- before:
+    unicodes: 05d0,05dc
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -dlig
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 05d0,05dc
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +dlig
+cssclasses: [c1, c0, arrow, c2]

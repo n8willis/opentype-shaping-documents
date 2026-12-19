@@ -1,0 +1,18 @@
+name: devanagari-akhn-kssa
+generator: hb-view
+font: images/example-fonts/TiroDevanagariHindi-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0915,25cc,094d,0937
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,-akhn
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0915,094d,0937
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,+akhn
+cssclasses: [c0, dc, c1, c2, arrow, c3]

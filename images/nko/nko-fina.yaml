@@ -1,0 +1,18 @@
+name: nko-fina
+generator: hb-view
+font: images/example-fonts/NotoSansNKo-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 07fa,07e5
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -fina
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 07fa,07e5
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +fina
+cssclasses: [c1, c0, arrow, c1, c0]

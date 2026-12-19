@@ -1,0 +1,18 @@
+name: devanagari-pres
+generator: hb-view
+font: images/example-fonts/TiroDevanagariHindi-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0916,093f
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,-pres
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0916,093f
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,+pres
+cssclasses: [c0, c1, arrow, c0, c1]

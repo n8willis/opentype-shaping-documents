@@ -1,0 +1,21 @@
+name: tibetan-blws
+generator: hb-view
+font: images/example-fonts/NotoSerifTibetan-Regular.ttf
+# Noto Sans Tibetan, as used in the original builds, was renamed
+# to Noto Serif Tibetan, with no changes to the design.
+# Issue thread with more info: https://github.com/notofonts/tibetan/issues/39
+basecolor: 000000
+components:
+- before:
+    unicodes: 0f4a,0f91
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -blws
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0f4a,0f91
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +blws
+cssclasses: [c0, c1, arrow, c2]

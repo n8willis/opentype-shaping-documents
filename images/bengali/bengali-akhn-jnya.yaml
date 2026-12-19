@@ -1,0 +1,18 @@
+name: bengali-akhn-jnya
+generator: hb-view
+font: images/example-fonts/TiroBangla-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 099c,25cc,09cd,099e
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,-akhn
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 099c,09cd,099e
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,+akhn
+cssclasses: [c0, dc, c1, c2, arrow, c3]

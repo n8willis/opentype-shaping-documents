@@ -1,0 +1,22 @@
+name: malayalam-blwf
+generator: hb-view
+font: images/example-fonts/Rachana-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0d4d,0d32
+    #font: /usr/share/fonts/truetype/malayalam/Rachana-Regular.ttf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -blwf
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0d4d,0d32
+    #font: /usr/share/fonts/truetype/malayalam/Rachana-Regular.ttf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +blwf
+cssclasses: [dc, c0, c1, arrow, dc, c1]
+duplicates:
+- malayalam-blwf-1

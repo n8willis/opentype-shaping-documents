@@ -1,0 +1,18 @@
+name: devanagari-matra-position
+generator: hb-view
+font: images/example-fonts/TiroDevanagariHindi-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 093f,091e,094d,200c,091e,094d,0939,094d,0930
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 091e,094d,200c,091e,094d,0939,094d,0930,093f
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -init,-pres
+cssclasses: [c0, dc, c1, c2, c3, c4, c5, arrow, c1, c2, c3, c0, c4, c5]

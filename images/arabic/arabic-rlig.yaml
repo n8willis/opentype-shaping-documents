@@ -1,0 +1,18 @@
+name: arabic-rlig
+generator: hb-view
+font: images/example-fonts/NotoNaskhArabic-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0644,0623
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -rlig
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0644,0623
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +rlig
+cssclasses: [c1, c0, arrow, c2, c2]

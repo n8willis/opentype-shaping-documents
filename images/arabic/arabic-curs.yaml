@@ -1,0 +1,20 @@
+name: arabic-curs
+generator: hb-view
+font: images/example-fonts/NotoNastaliqUrdu-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0642,0633,0645
+    #font: /usr/share/fonts/truetype/noto/NotoNastaliqUrdu-Regular.ttf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -curs
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0642,0633,0645
+    #font: /usr/share/fonts/truetype/noto/NotoNastaliqUrdu-Regular.ttf
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +curs
+cssclasses: [c4, c3, c2, c1, c0, arrow, c4, c3, c2, c1, c0]

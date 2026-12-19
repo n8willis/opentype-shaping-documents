@@ -1,0 +1,18 @@
+name: malayalam-dot-reph
+generator: hb-view
+font: images/example-fonts/NotoSerifMalayalam-Regular.ttf
+basecolor: 000000
+components:
+- before:
+    unicodes: 0d30,0d4d
+    fontsize: 110
+    margin: 2,16,2,16
+    features: -akhn
+- right-arrow:
+    file: images/COMMON/right-arrow.svg
+- after:
+    unicodes: 0d4e
+    fontsize: 110
+    margin: 2,16,2,16
+    features: +rphf
+cssclasses: [c0, c1, arrow, dc, c0]
