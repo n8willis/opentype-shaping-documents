@@ -1,18 +1,18 @@
 name: gurmukhi-matra-position
 generator: hb-view
-font: images/example-fonts/NotoSerifGurmukhi-Regular.otf
+font: images/example-fonts/TiroGurmukhi-Regular.ttf
 basecolor: 000000
 components:
 - before:
     unicodes: 0a25,0a3f,0a4d,0a32,0a4d,0a35,0a4d,0a1a
     fontsize: 110
-    margin: 2,16,24,16
+    margin: 16,16,40,16
     features: -init
 - right-arrow:
     file: images/COMMON/right-arrow.svg
 - after:
     unicodes: 0a25,0a4d,0a32,0a4d,0a35,0a4d,0a1a,0a3f
     fontsize: 110
-    margin: 2,16,24,16
+    margin: 16,16,40,16
     features: -init
-cssclasses: [c0, c1, c2, c3, c4, c5, arrow, c1, c2, c3, c4, c0, c5]
+cssclasses: [c0, c1, c2, c3, c4, c5, c6, arrow, c1, c2, c0, c3, c4, c5, c6]

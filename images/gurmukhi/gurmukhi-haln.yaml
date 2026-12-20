@@ -1,17 +1,17 @@
 name: gurmukhi-haln
 generator: hb-view
-font: images/example-fonts/NotoSerifGurmukhi-Regular.otf
+font: images/example-fonts/MuktaMahee-Regular.ttf
 basecolor: 000000
 components:
 - before:
-    unicodes: 0a5c,0a4d
+    unicodes: 0a19,0a4d
     fontsize: 110
     margin: 2,16,2,16
     features: -init,-haln,-half,-blwm
 - right-arrow:
     file: images/COMMON/right-arrow.svg
 - after:
-    unicodes: 0a5c,0a4d
+    unicodes: 0a19,0a4d
     fontsize: 110
     margin: 2,16,2,16
     features: -init,+haln

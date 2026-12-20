@@ -1,18 +1,18 @@
 name: gurmukhi-blws
 generator: hb-view
-font: images/example-fonts/NotoSerifGurmukhi-Regular.otf
+font: images/example-fonts/TiroGurmukhi-Regular.ttf
 basecolor: 000000
 components:
 - before:
-    unicodes: 0a15,25cc,0a4d,0a30
+    unicodes: 0a21,0a4d,0a17
     fontsize: 110
     margin: 2,16,2,16
     features: -init,-blws
 - right-arrow:
     file: images/COMMON/right-arrow.svg
 - after:
-    unicodes: 0a15,0a4d,0a30
+    unicodes: 0a21,0a4d,0a17
     fontsize: 110
     margin: 2,16,2,16
     features: -init,+blws
-cssclasses: [c0, dc, c1, arrow, c2]
+cssclasses: [c0, c1, arrow, c0, c1, c1]

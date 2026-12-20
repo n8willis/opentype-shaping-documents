@@ -1,10 +1,10 @@
 name: gurmukhi-nukt
 generator: hb-view
-font: images/example-fonts/NotoSerifGurmukhi-Regular.otf
+font: images/example-fonts/MuktaMahee-Regular.ttf
 basecolor: 000000
 components:
 - before:
-    unicodes: 0a21,25cc,0a3c
+    unicodes: 0a21,0a3c
     fontsize: 110
     margin: 2,16,2,16
     features: -init,-nukt
@@ -15,4 +15,4 @@ components:
     fontsize: 110
     margin: 2,16,2,16
     features: -init,+nukt
-cssclasses: [c0, dc, c1, arrow, c2]
+cssclasses: [c0, c1, arrow, c2]

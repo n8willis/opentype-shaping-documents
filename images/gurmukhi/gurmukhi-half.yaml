@@ -1,6 +1,6 @@
 name: gurmukhi-half
 generator: hb-view
-font: images/example-fonts/NotoSerifGurmukhi-Regular.otf
+font: images/example-fonts/TiroGurmukhi-Regular.ttf
 basecolor: 000000
 components:
 - before:

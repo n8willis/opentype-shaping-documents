@@ -1,17 +1,17 @@
 name: gurmukhi-abvm
 generator: hb-view
-font: images/example-fonts/NotoSerifGurmukhi-Regular.otf
+font: images/example-fonts/TiroGurmukhi-Regular.ttf
 basecolor: 000000
 components:
 - before:
-    unicodes: 0a20,0a48
+    unicodes: 0a28,0a01
     fontsize: 110
     margin: 2,16,2,16
     features: -init,-abvm
 - right-arrow:
     file: images/COMMON/right-arrow.svg
 - after:
-    unicodes: 0a20,0a48
+    unicodes: 0a28,0a01
     fontsize: 110
     margin: 2,16,2,16
     features: -init,+abvm

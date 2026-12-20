@@ -1411,15 +1411,6 @@ the shaping engine must test:
 > `<gur2>` may implement the `half` feature using explicit <samp>"Halant"</samp>
 > glyphs, as illustrated here.
 
-:::{figure-md}
-![Half-form composition](/images/gurmukhi/gurmukhi-half.svg "Half-form composition"){.shaping-demo .inline-svg .greyscale-svg #gurmukhi-half}
-
-Half-form composition
-:::
-
-```{svg-color-toggle-button} gurmukhi-half
-```
-
 
 #### Stage 3, step 10: pstf ####
 
@@ -1742,6 +1733,16 @@ The `psts` feature replaces post-base-consonant glyphs with special
 presentation forms. This usually includes replacing right-side
 dependent vowels (matras) with stylistic variants or replacing
 post-base-consonant/matra pairs with contextual ligatures.
+
+:::{figure-md}
+![Post-base form substitution](/images/gurmukhi/gurmukhi-psts.svg "Post-base form substitution"){.shaping-demo .inline-svg .greyscale-svg #gurmukhi-psts}
+
+Post-base form substitution
+:::
+
+```{svg-color-toggle-button} gurmukhi-psts
+```
+
 
 The `haln` feature replaces word-final <samp>"_Consonant_,Halant"</samp> pairs with
 special presentation forms. This can include stylistic variants of the
